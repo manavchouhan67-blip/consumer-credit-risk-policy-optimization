@@ -1,0 +1,4 @@
+policy,pd_cutoff,approved_accounts,rejected_accounts,approval_rate_pct,approved_bad_rate_pct,approved_expected_loss_usd,expected_loss_reduction_pct,bad_capture_rate_pct
+Approve all benchmark,1.0,22409,0,100.0,6.6982,8975380.61,0.0,0.0
+Approximately 14% expected-loss reduction,0.685128,22129,280,98.7505,5.9605,7648524.66,14.7833,12.1252
+Approximately 90% approval volume,0.113576,20268,2141,90.4458,3.5031,4311344.98,51.9648,52.6982

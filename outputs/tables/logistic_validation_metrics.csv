@@ -1,0 +1,12 @@
+Metric,Value
+ROC-AUC,0.850285045872734
+Average precision,0.36175153555332973
+Brier score,0.051151045458093035
+KS statistic,0.5550027618983748
+KS probability threshold,0.04402730596138613
+Precision at 50% threshold,0.5578947368421052
+Recall at 50% threshold,0.1411451398135819
+F1 at 50% threshold,0.2252922422954304
+Precision at KS threshold,0.18734529702970298
+Recall at KS threshold,0.8062583222370173
+F1 at KS threshold,0.30404217926186294

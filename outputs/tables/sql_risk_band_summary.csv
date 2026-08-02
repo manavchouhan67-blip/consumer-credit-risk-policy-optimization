@@ -1,0 +1,6 @@
+risk_band,accounts,bad_outcomes,average_predicted_pd_pct,actual_bad_rate_pct
+1. Below 3%,11168,121,2.7697,1.0835
+2. 3% to 5%,7037,288,3.7331,4.0927
+3. 5% to 10%,1877,266,6.7588,14.1716
+4. 10% to 20%,861,183,14.1148,21.2544
+5. 20% and above,1466,643,46.0766,43.8608

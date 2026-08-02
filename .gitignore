@@ -1,0 +1,25 @@
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# VS Code settings
+.vscode/
+
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+
+# Trained model files
+models/*.joblib
+models/*.pkl
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
