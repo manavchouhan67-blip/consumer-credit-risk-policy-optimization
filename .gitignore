@@ -23,3 +23,5 @@ models/*.pkl
 # Operating-system files
 .DS_Store
 Thumbs.db
+# Exclude account-level model scores
+outputs/tables/holdout_scored_portfolio.csv
